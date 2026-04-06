@@ -8,6 +8,10 @@ public class GitDemo2026Application {
 
 	public static void main(String[] args) {
 		SpringApplication.run(GitDemo2026Application.class, args);
+
+
+
 	}
+
 
 }
